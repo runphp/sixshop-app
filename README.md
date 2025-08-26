@@ -90,7 +90,7 @@ SixShop扩展旨在为ThinkPHP开发者们开发出更易维护的项目
    在 `~/.composer/auth.json` 中添加认证信息
    ```json
    {
-      "headers": {
+      "custom-headers": {
         "packagist.jd29.com": {
             "X-API-KEY": "5f280c17d5958****************************************0893f506ca01acef704"
         }
