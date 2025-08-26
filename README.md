@@ -1,5 +1,11 @@
 # SixShop应用
 
+这是一个纯净版的ThinkPHP项目，基于ThinkPHP8.1开发，添加了DDEV开发环境的配置。
+
+我们的目标是你的项目就是目前这一个项目，只需要安装扩展即可完成开发，不需要修改项目代码，你的业务逻辑应该在某个扩展中完成。
+
+欢迎PHP开发者加入我们，一起开发SixShop扩展。
+
 ## 安装依赖
 
 ```bash
@@ -136,5 +142,3 @@ SixShop扩展旨在为ThinkPHP开发者们开发出更易维护的项目
 
 13. 扩展的配置，默认自动加载扩展目录下`config.php`文件，可以参考`backend/vendor/six-shop/hello/config.php`
     统一配置的实现目前需要安装`six-shop/system`，后续会单独的扩展包，目前配置的实现是使用 [form-create](https://form-create.com/v3/designer/) 生成配置表单即可，支持子表单组件
-
-## 欢迎PHP开发者加入我们
