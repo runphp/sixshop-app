@@ -1,4 +1,4 @@
-# Sixshop应用
+# SixShop应用
 
 ## 安装依赖
 
@@ -15,7 +15,7 @@ ddev launch # 或者访问 https://app.ddev.site/
 
 ## SixShop扩展特性
 
-sishop扩展旨在为ThinkPHP开发者们开发出更易维护的项目
+SixShop扩展旨在为ThinkPHP开发者们开发出更易维护的项目
 
 每个项目都是不同的扩展组合而成，对ThinkPHP应用的扩展只需要通过`composer require` 进行安装（包括数据的迁移脚本）
 
